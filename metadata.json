@@ -1,0 +1,6 @@
+{
+  "name": "SiteCheck AI",
+  "description": "Multimodal Field Inspection & Compliance Co-Pilot that analyzes walkthrough videos, spoken audio, and reference safety standards with SQL persistence and Google Workspace reporting.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
